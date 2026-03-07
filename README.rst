@@ -38,9 +38,9 @@ From source:
 
 ::
 
-  pip install git+https://github.com/maurope/mh2.git
-
-
+  git clone https://github.com/maurope/mh2.git
+  cd mh2
+  pip install .
 
 
 Basic Usage
